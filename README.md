@@ -2,6 +2,8 @@
 
 Firmware for an Electrium Mobility e-bike dashboard/controller that reads telemetry over **VESC UART** and renders ride/battery information on a **TFT display** (ESP32).
 
+<img width="357" height="462" alt="Electrium Mobility png" src="https://github.com/user-attachments/assets/c5a77768-583e-47a2-88c5-5749f6086920" />
+
 Safety note: This repository is for a student design team project. Test on a stand, verify wiring, and use appropriate fusing/current limits before riding.
 
 ## What It Does
